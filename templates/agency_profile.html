@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block body %}
+{% include "partials/topbar.html" %}
+<main class="page-wrap">
+  <div class="breadcrumbs"><a href="/home">Home</a><span>/</span><span>Agency Profile</span></div>
+  <div class="page-heading"><span class="heading-line"></span><div class="page-heading-row"><span class="page-heading-badge theme-blue"><i data-lucide="building-2" style="width:22px;height:22px"></i></span><h1>Agency Profile</h1></div></div>
+  <div id="agency-profile-mount"></div>
+</main>
+{% endblock %}
+{% block scripts %}
+<script src="/static/js/auth.js?v=20261221a"></script>
+{% endblock %}

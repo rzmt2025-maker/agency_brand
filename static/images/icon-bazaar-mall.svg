@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Golden arched handle -->
+  <path d="M36 52 C36 24 84 24 84 52" stroke="#162B4D" stroke-width="12" stroke-linecap="round"/>
+  <path d="M36 52 C36 24 84 24 84 52" stroke="#EAB543" stroke-width="5.2" stroke-linecap="round"/>
+  <!-- Basket body -->
+  <path d="M22 58 H98 L88 98 C87 101 84 103 80 103 H40 C36 103 33 101 32 98 L22 58 Z" fill="#FFFFFF" stroke="#162B4D" stroke-width="4.2" stroke-linejoin="round"/>
+  <!-- Coral-red accent grid quadrant inside basket -->
+  <path d="M58 76 H93 L88 98 C87 101 84 103 80 103 H58 V76 Z" fill="#E55842" opacity="0.22"/>
+  <line x1="60" y1="60" x2="60" y2="102" stroke="#E55842" stroke-width="4.2"/>
+  <line x1="27" y1="78" x2="93" y2="78" stroke="#E55842" stroke-width="4.2"/>
+  <!-- Navy wireframe vertical & horizontal lines -->
+  <line x1="42" y1="60" x2="46" y2="102" stroke="#162B4D" stroke-width="3.8"/>
+  <line x1="78" y1="60" x2="74" y2="102" stroke="#162B4D" stroke-width="3.8"/>
+  <line x1="30" y1="90" x2="90" y2="90" stroke="#162B4D" stroke-width="3.6"/>
+  <!-- Coral-red top rim -->
+  <rect x="14" y="48" width="92" height="12" rx="6" fill="#E55842" stroke="#162B4D" stroke-width="4"/>
+</svg>

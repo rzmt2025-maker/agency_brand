@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block body %}
+{% include "partials/topbar.html" %}
+<main class="page-wrap">
+  <div class="breadcrumbs"><a href="/home">Home</a><span>/</span><a href="/ooh-media-bazaar">OOH Media Bazaar</a><span>/</span><span>OOH Yard</span></div>
+  <div class="page-heading"><span class="heading-line"></span><div class="page-heading-row"><span class="page-heading-badge logo-badge"><img src="/static/images/icon-ooh-yard.svg?v=20261228a" alt="OOH Yard" style="width:28px;height:28px;object-fit:contain" /></span><h1>OOH Yard</h1></div></div>
+  <div id="partners-mount"></div>
+</main>
+{% endblock %}
+{% block scripts %}
+<script src="/static/js/market.js?v=20261231f"></script>
+{% endblock %}

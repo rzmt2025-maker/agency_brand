@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Handle -->
+  <path d="M36 68 L44 96 H56 L49 68 Z" fill="#8199BA" stroke="#162B4D" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Megaphone cone -->
+  <path d="M22 46 H44 L84 24 V92 L44 70 H22 C17 70 14 66 14 61 V55 C14 50 17 46 22 46 Z" fill="#FFFFFF" stroke="#162B4D" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M44 46 L84 24 V92 L44 70 V46 Z" fill="#E55842" stroke="#162B4D" stroke-width="4.2" stroke-linejoin="round"/>
+  <rect x="14" y="46" width="30" height="24" rx="6" fill="#8199BA" stroke="#162B4D" stroke-width="4"/>
+  <!-- Golden broadcast waves -->
+  <path d="M94 44 C102 52 102 64 94 72" stroke="#EAB543" stroke-width="4.8" stroke-linecap="round"/>
+  <path d="M102 35 C114 48 114 68 102 81" stroke="#162B4D" stroke-width="4" stroke-linecap="round"/>
+</svg>

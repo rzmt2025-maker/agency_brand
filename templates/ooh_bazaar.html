@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block body %}
+{% include "partials/topbar.html" %}
+<main class="page-wrap">
+  <div class="breadcrumbs"><a href="/home">Home</a><span>/</span><a href="/ooh-media-bazaar">OOH Media Bazaar</a><span>/</span><span>Reboard</span></div>
+  <div class="page-heading"><span class="heading-line"></span><div class="page-heading-row"><span class="page-heading-badge theme-amber"><i data-lucide="map-pinned" style="width:22px;height:22px"></i></span><h1>Reboard</h1></div></div>
+  <div id="bazaar-mount"></div>
+</main>
+{% endblock %}
+{% block scripts %}
+<script src="/static/js/market.js?v=20261220m"></script>
+{% endblock %}

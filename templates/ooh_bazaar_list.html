@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block body %}
+{% include "partials/topbar.html" %}
+<main class="page-wrap">
+  <div class="breadcrumbs"><a href="/home">Home</a><span>/</span><a href="/ooh-bazaar">Reboard</a><span>/</span><span>List New Physical Asset</span></div>
+  <div class="page-heading"><span class="heading-line"></span><div class="page-heading-row"><span class="page-heading-badge theme-teal"><i data-lucide="file-plus" style="width:22px;height:22px"></i></span><h1>List New Physical Asset</h1></div></div>
+  <div id="list-asset-mount"></div>
+</main>
+{% endblock %}
+{% block scripts %}
+<script src="/static/js/market.js?v=20261231f"></script>
+{% endblock %}

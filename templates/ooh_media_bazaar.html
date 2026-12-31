@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block body %}
+{% include "partials/topbar.html" %}
+<main class="page-wrap">
+  <div class="breadcrumbs"><a href="/home">Home</a><span>/</span><span>OOH Media Bazaar</span></div>
+  <div class="page-heading"><span class="heading-line"></span><div class="page-heading-row"><span class="page-heading-badge theme-emerald"><img src="/static/images/media-bazaar-icon.svg?v=20261228a" alt="OOH Media Bazaar" style="width:26px;height:26px;object-fit:contain" /></span><h1>OOH Media Bazaar</h1></div></div>
+  <div class="google-search-wrap" id="bazaar-google-search"></div>
+  <div class="icon-tile-grid" data-media-bazaar-grid>
+    <a href="/ooh-partners" class="icon-tile" aria-label="OOH Yard" title="OOH Yard">
+      <span class="icon-tile-box"><img src="/static/images/icon-ooh-yard.svg?v=20261228a" alt="OOH Yard" class="custom-tile-svg" /></span>
+      <span class="icon-tile-label">OOH Yard</span>
+    </a>
+    <a href="/eye-store" class="icon-tile" aria-label="Eye Store" title="Eye Store">
+      <span class="icon-tile-box"><img src="/static/images/icon-eye-store.svg?v=20261228a" alt="Eye Store" class="custom-tile-svg" /></span>
+      <span class="icon-tile-label">Eye Store</span>
+    </a>
+    <a href="/brand?section=office-daily" class="icon-tile" aria-label="Office Daily" title="Office Daily">
+      <span class="icon-tile-box"><img src="/static/images/icon-office-daily.svg?v=20261228a" alt="Office Daily" class="custom-tile-svg" /></span>
+      <span class="icon-tile-label">Office Daily</span>
+    </a>
+    <button type="button" class="icon-tile" data-bazaar-feature="media-mall" aria-label="Bazaar Mall" title="Bazaar Mall">
+      <span class="icon-tile-box"><img src="/static/images/icon-bazaar-mall.svg?v=20261228a" alt="Bazaar Mall" class="custom-tile-svg" /></span>
+      <span class="icon-tile-label">Bazaar Mall</span>
+    </button>
+    <a href="/brand?section=ticket-box" class="icon-tile" aria-label="TicketBack" title="TicketBack">
+      <span class="icon-tile-box"><img src="/static/images/icon-ticketback.svg?v=20261228a" alt="TicketBack" class="custom-tile-svg" /></span>
+      <span class="icon-tile-label">TicketBack</span>
+    </a>
+    <a href="/brand?section=gram-box" class="icon-tile" aria-label="GramBox" title="GramBox">
+      <span class="icon-tile-box"><img src="/static/images/icon-grambox.svg?v=20261228a" alt="GramBox" class="custom-tile-svg" /></span>
+      <span class="icon-tile-label">GramBox</span>
+    </a>
+    <button type="button" class="icon-tile" data-bazaar-feature="inkvox" aria-label="InkVox" title="InkVox">
+      <span class="icon-tile-box"><img src="/static/images/icon-inkvox.svg?v=20261228a" alt="InkVox" class="custom-tile-svg" /></span>
+      <span class="icon-tile-label">InkVox</span>
+    </button>
+    <button type="button" class="icon-tile" data-bazaar-feature="graphina" aria-label="GRAPHINA" title="GRAPHINA">
+      <span class="icon-tile-box"><img src="/static/images/icon-graphina.svg?v=20261228a" alt="GRAPHINA" class="custom-tile-svg" /></span>
+      <span class="icon-tile-label">GRAPHINA</span>
+    </button>
+    <button type="button" class="icon-tile" data-bazaar-feature="reelo" aria-label="REELO AI" title="REELO AI">
+      <span class="icon-tile-box"><img src="/static/images/icon-reelo.svg?v=20261228a" alt="REELO AI" class="custom-tile-svg" /></span>
+      <span class="icon-tile-label">REELO AI</span>
+    </button>
+    <a href="/ooh-bazaar" class="icon-tile" aria-label="ReBoard" title="ReBoard">
+      <span class="icon-tile-box"><img src="/static/images/icon-reboard.svg?v=20261228a" alt="ReBoard" class="custom-tile-svg" /></span>
+      <span class="icon-tile-label">ReBoard</span>
+    </a>
+    <a href="/brand?section=campaigns" class="icon-tile" aria-label="Campaigns" title="Campaigns">
+      <span class="icon-tile-box"><img src="/static/images/icon-campaigns.svg?v=20261228a" alt="Campaigns" class="custom-tile-svg" /></span>
+      <span class="icon-tile-label">Campaigns</span>
+    </a>
+    <a href="/home" class="icon-tile" aria-label="TAARAA OS" title="TAARAA OS">
+      <span class="icon-tile-box"><img src="/static/images/icon-taaraa-logo.svg?v=20261228a" alt="TAARAA OS" class="custom-tile-svg" /></span>
+      <span class="icon-tile-label">TAARAA OS</span>
+    </a>
+  </div>
+</main>
+{% endblock %}
+{% block scripts %}
+<script src="/static/js/market.js?v=20261220d"></script>
+{% endblock %}

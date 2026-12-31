@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+{% block body %}
+{% include "partials/topbar.html" %}
+<main class="page-wrap home-page home-centered">
+  <div class="home-search google-search-wrap" id="home-global-search"></div>
+  <div class="home-launcher-stage">
+    <div class="icon-tile-grid home-launcher-grid" aria-label="Agency Launchers">
+      <a href="/ooh-ad-exchange" class="icon-tile" aria-label="OOH Ad Exchange" title="OOH Ad Exchange">
+        <span class="icon-tile-box"><img src="/static/images/icon-ad-exchange.svg?v=20261228a" alt="OOH Ad Exchange" class="custom-tile-svg" /></span>
+        <span class="icon-tile-label">OOH Ad Exchange</span>
+      </a>
+      <button type="button" class="icon-tile" data-bazaar-launcher-trigger aria-expanded="false" aria-controls="home-bazaar-launcher" aria-label="OOH Media Bazaar" title="OOH Media Bazaar">
+        <span class="icon-tile-box"><img src="/static/images/media-bazaar-icon.svg?v=20261228a" alt="OOH Media Bazaar" class="custom-tile-svg" /></span>
+        <span class="icon-tile-label">OOH Media Bazaar</span>
+      </button>
+    </div>
+    <aside class="google-apps-launcher hidden" id="home-bazaar-launcher" role="region" aria-label="OOH Media Bazaar Apps">
+      <span class="google-apps-caret" aria-hidden="true"></span>
+      <div class="google-apps-scroll">
+        <div class="google-apps-header">
+          <h2 class="google-apps-heading">OOH MEDIA BAZAAR</h2>
+          <button type="button" class="google-apps-close-btn" aria-label="Close launcher" data-bazaar-launcher-close><i data-lucide="x" style="width:20px;height:20px"></i></button>
+        </div>
+        <div class="google-apps-search">
+          <i data-lucide="search" style="width:16px;height:16px"></i>
+          <input type="search" placeholder="Search apps" aria-label="Search apps" data-bazaar-app-search />
+        </div>
+        <div class="google-apps-rail">
+          <button type="button" class="google-apps-nav" aria-label="Scroll tools left" data-bazaar-scroll-prev>
+            <i data-lucide="chevron-left" style="width:16px;height:16px"></i>
+          </button>
+          <div class="google-apps-grid" data-bazaar-app-grid>
+          <a href="/ooh-partners" class="google-app-item" data-app-name="ooh yard partner">
+            <img src="/static/images/icon-ooh-yard.svg?v=20261228a" alt="OOH Yard" class="google-app-svg" />
+            <span class="google-app-name">OOH YARD</span>
+          </a>
+          <a href="/eye-store" class="google-app-item" data-app-name="eye store hardware ibox itag">
+            <img src="/static/images/icon-eye-store.svg?v=20261228a" alt="Eye Store" class="google-app-svg" />
+            <span class="google-app-name">EYE STORE</span>
+          </a>
+          <a href="/brand?section=office-daily" class="google-app-item" data-app-name="office daily checklist ops">
+            <img src="/static/images/icon-office-daily.svg?v=20261228a" alt="Office Daily" class="google-app-svg" />
+            <span class="google-app-name">OFFICE DAILY</span>
+          </a>
+          <button type="button" class="google-app-item" data-bazaar-feature="media-mall" data-app-name="bazaar mall media mall marketplace">
+            <img src="/static/images/icon-bazaar-mall.svg?v=20261228a" alt="Bazaar Mall" class="google-app-svg" />
+            <span class="google-app-name">BAZAAR MALL</span>
+          </button>
+          <a href="/brand?section=ticket-box" class="google-app-item" data-app-name="ticketback ticket box support">
+            <img src="/static/images/icon-ticketback.svg?v=20261228a" alt="TicketBack" class="google-app-svg" />
+            <span class="google-app-name">TicketBack</span>
+          </a>
+          <a href="/brand?section=gram-box" class="google-app-item" data-app-name="grambox gram box social">
+            <img src="/static/images/icon-grambox.svg?v=20261228a" alt="GramBox" class="google-app-svg" />
+            <span class="google-app-name">GramBox</span>
+          </a>
+          <a href="/brand?section=creative-suite&studio=inkvox" class="google-app-item" data-app-name="inkvox copy voice ai">
+            <img src="/static/images/icon-inkvox.svg?v=20261228a" alt="InkVox" class="google-app-svg" />
+            <span class="google-app-name">InkVox</span>
+          </a>
+          <a href="/brand?section=creative-suite&studio=graphina" class="google-app-item" data-app-name="graphina visual design poster">
+            <img src="/static/images/icon-graphina.svg?v=20261228a" alt="Graphina" class="google-app-svg" />
+            <span class="google-app-name">GRAPHINA</span>
+          </a>
+          <a href="/brand?section=creative-suite&studio=reelo-ai" class="google-app-item" data-app-name="reelo ai video motion reel">
+            <img src="/static/images/icon-reelo.svg?v=20261228a" alt="Reelo AI" class="google-app-svg" />
+            <span class="google-app-name">REELO AI</span>
+          </a>
+          <a href="/ooh-bazaar" class="google-app-item" data-app-name="reboard billboard asset">
+            <img src="/static/images/icon-reboard.svg?v=20261228a" alt="ReBoard" class="google-app-svg" />
+            <span class="google-app-name">ReBoard</span>
+          </a>
+          <a href="/brand?section=campaigns" class="google-app-item" data-app-name="campaigns brand pipeline">
+            <img src="/static/images/icon-campaigns.svg?v=20261228a" alt="Campaigns" class="google-app-svg" />
+            <span class="google-app-name">Campaigns</span>
+          </a>
+          <a href="/home" class="google-app-item" data-app-name="taaraa os home">
+            <img src="/static/images/icon-taaraa-logo.svg?v=20261228a" alt="TAARAA OS" class="google-app-svg" />
+            <span class="google-app-name">TAARAA OS</span>
+          </a>
+          </div>
+          <button type="button" class="google-apps-nav" aria-label="Scroll tools right" data-bazaar-scroll-next>
+            <i data-lucide="chevron-right" style="width:16px;height:16px"></i>
+          </button>
+        </div>
+        <p class="google-apps-empty hidden" data-bazaar-app-empty>No matching apps found.</p>
+      </div>
+    </aside>
+  </div>
+</main>
+{% endblock %}
+{% block scripts %}
+<script src="/static/js/market.js?v=20261220f"></script>
+{% endblock %}

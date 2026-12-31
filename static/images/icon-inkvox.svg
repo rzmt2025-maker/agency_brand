@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Left audio waveform bars -->
+  <line x1="16" y1="54" x2="16" y2="68" stroke="#8199BA" stroke-width="5.2" stroke-linecap="round"/>
+  <line x1="25" y1="46" x2="25" y2="76" stroke="#8199BA" stroke-width="5.2" stroke-linecap="round"/>
+  <line x1="34" y1="36" x2="34" y2="86" stroke="#8199BA" stroke-width="5.2" stroke-linecap="round"/>
+  <!-- Right audio waveform bars -->
+  <line x1="86" y1="36" x2="86" y2="86" stroke="#8199BA" stroke-width="5.2" stroke-linecap="round"/>
+  <line x1="95" y1="46" x2="95" y2="76" stroke="#8199BA" stroke-width="5.2" stroke-linecap="round"/>
+  <line x1="104" y1="54" x2="104" y2="68" stroke="#8199BA" stroke-width="5.2" stroke-linecap="round"/>
+  <!-- Pen top coral cap -->
+  <path d="M44 12 H76 L72 44 H48 L44 12 Z" fill="#E55842" stroke="#162B4D" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Pen collar ring -->
+  <rect x="46" y="44" width="28" height="9" rx="3" fill="#8199BA" stroke="#162B4D" stroke-width="3.8"/>
+  <!-- Pen nib -->
+  <path d="M50 53 H70 L76 74 L60 106 L44 74 L50 53 Z" fill="#C7D6EA" stroke="#162B4D" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Nib slit and breather hole -->
+  <line x1="60" y1="76" x2="60" y2="104" stroke="#162B4D" stroke-width="3.4"/>
+  <circle cx="60" cy="73" r="4.5" fill="#FFFFFF" stroke="#162B4D" stroke-width="3.2"/>
+</svg>

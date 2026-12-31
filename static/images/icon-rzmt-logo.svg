@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect x="8" y="8" width="104" height="104" rx="22" fill="#FFFFFF"/>
+  <!-- Top navy geometric curve -->
+  <path d="M22 22 H62 C76 22 86 30 86 43 C86 52 80 58 70 61 L50 48 L22 22 Z" fill="#1D3B6B"/>
+  <!-- Left-lower navy wedge -->
+  <path d="M22 66 L50 42 V72 L22 98 Z" fill="#1D3B6B"/>
+  <!-- Right upper coral triangle / R-head accent -->
+  <path d="M68 22 L98 48 L68 72 Z" fill="#E55842"/>
+  <!-- Lower right coral leg -->
+  <path d="M54 74 H76 L98 98 H74 C63 98 54 88 54 74 Z" fill="#E55842"/>
+  <!-- Subtle gold Fibonacci hairline accents -->
+  <circle cx="62" cy="60" r="10" stroke="#EAB543" stroke-width="2.2" fill="none" opacity="0.85"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <g transform="rotate(-45 60 60)">
+    <!-- Ticket main white body with side notches -->
+    <path d="M12 34 H82 V86 H12 V70 A10 10 0 0 0 12 50 Z" fill="#FFFFFF" stroke="#162B4D" stroke-width="4.2" stroke-linejoin="round"/>
+    <!-- Right coral tear-off stub -->
+    <path d="M82 34 H108 V50 A10 10 0 0 0 108 70 V86 H82 Z" fill="#E55842" stroke="#162B4D" stroke-width="4.2" stroke-linejoin="round"/>
+    <!-- Perforation dashed seam -->
+    <line x1="82" y1="40" x2="82" y2="80" stroke="#162B4D" stroke-width="3.4" stroke-dasharray="5 5" stroke-linecap="round"/>
+    <!-- U-turn return arrow (steel blue shaft + coral arrow head) -->
+    <path d="M36 72 H62 C70 72 72 66 72 60 C72 54 68 48 60 48 H44" stroke="#162B4D" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M36 72 H62 C70 72 72 66 72 60 C72 54 68 48 60 48 H44" stroke="#8199BA" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <polygon points="28,48 47,36 47,60" fill="#E55842" stroke="#162B4D" stroke-width="3.6" stroke-linejoin="round"/>
+  </g>
+</svg>

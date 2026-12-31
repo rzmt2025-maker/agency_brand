@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Back right coral-red folder sheet -->
+  <rect x="44" y="18" width="54" height="72" rx="6" fill="#E55842" stroke="#162B4D" stroke-width="4.2"/>
+  <!-- Back left steel-blue sheet -->
+  <rect x="20" y="28" width="56" height="74" rx="6" fill="#8199BA" stroke="#162B4D" stroke-width="4.2"/>
+  <!-- Front main white document -->
+  <path d="M32 24 H76 L90 38 V96 C90 99 88 102 84 102 H38 C34 102 32 99 32 96 V24 Z" fill="#FFFFFF" stroke="#162B4D" stroke-width="4.2" stroke-linejoin="round"/>
+  <!-- Folded page corner -->
+  <path d="M76 24 V38 H90" stroke="#162B4D" stroke-width="3.8" stroke-linejoin="round" fill="#C7D6EA"/>
+  <!-- Golden emblem square -->
+  <rect x="42" y="36" width="16" height="16" rx="3" fill="#EAB543" stroke="#162B4D" stroke-width="3.2"/>
+  <!-- Document text lines -->
+  <line x1="64" y1="48" x2="80" y2="48" stroke="#8199BA" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="42" y1="62" x2="80" y2="62" stroke="#8199BA" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="42" y1="73" x2="78" y2="73" stroke="#8199BA" stroke-width="4.2" stroke-linecap="round"/>
+  <line x1="42" y1="84" x2="66" y2="84" stroke="#E55842" stroke-width="4.2" stroke-linecap="round"/>
+</svg>

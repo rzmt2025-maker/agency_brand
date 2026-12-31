@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block body %}
+{% include "partials/topbar.html" %}
+<main class="page-wrap">
+  <div class="breadcrumbs"><a href="/home">Home</a><span>/</span><a href="/ooh-media-bazaar">OOH Media Bazaar</a><span>/</span><span>Eye Store</span></div>
+  <div class="page-heading"><span class="heading-line"></span><div class="page-heading-row"><span class="page-heading-badge theme-rose"><i data-lucide="eye" style="width:22px;height:22px"></i></span><h1>Eye Store</h1></div></div>
+  <div id="eyestore-mount"></div>
+</main>
+{% endblock %}
+{% block scripts %}
+<script src="/static/js/market.js?v=20261216a"></script>
+{% endblock %}

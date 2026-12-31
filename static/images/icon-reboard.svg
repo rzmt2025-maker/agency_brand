@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- 3 Golden top floodlights -->
+  <line x1="34" y1="22" x2="34" y2="32" stroke="#162B4D" stroke-width="3.6"/>
+  <rect x="26" y="15" width="16" height="8" rx="3" fill="#EAB543" stroke="#162B4D" stroke-width="3.2"/>
+  <line x1="60" y1="22" x2="60" y2="32" stroke="#162B4D" stroke-width="3.6"/>
+  <rect x="52" y="15" width="16" height="8" rx="3" fill="#EAB543" stroke="#162B4D" stroke-width="3.2"/>
+  <line x1="86" y1="22" x2="86" y2="32" stroke="#162B4D" stroke-width="3.6"/>
+  <rect x="78" y="15" width="16" height="8" rx="3" fill="#EAB543" stroke="#162B4D" stroke-width="3.2"/>
+  <!-- Billboard frame -->
+  <rect x="14" y="32" width="92" height="54" rx="7" fill="#FFFFFF" stroke="#162B4D" stroke-width="4.2"/>
+  <!-- Infinity recycle loop: Left coral loop + Right steel-blue loop -->
+  <path d="M58 59 C52 46 30 43 28 59 C26 75 50 75 60 59" stroke="#162B4D" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M58 59 C52 46 30 43 28 59 C26 75 50 75 60 59" stroke="#E55842" stroke-width="5.2" stroke-linecap="round" fill="none"/>
+  <path d="M60 59 C70 43 94 43 92 59 C90 75 68 74 62 63" stroke="#162B4D" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M60 59 C70 43 94 43 92 59 C90 75 68 74 62 63" stroke="#8199BA" stroke-width="5.2" stroke-linecap="round" fill="none"/>
+  <!-- Arrow heads on infinity loop -->
+  <polygon points="48,49 36,41 38,54" fill="#E55842" stroke="#162B4D" stroke-width="2.6" stroke-linejoin="round"/>
+  <polygon points="71,69 84,76 82,63" fill="#8199BA" stroke="#162B4D" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- Catwalk railing & support pole -->
+  <line x1="16" y1="92" x2="104" y2="92" stroke="#162B4D" stroke-width="3.6" stroke-linecap="round"/>
+  <rect x="54" y="86" width="12" height="22" fill="#8199BA" stroke="#162B4D" stroke-width="3.6"/>
+  <line x1="42" y1="108" x2="78" y2="108" stroke="#162B4D" stroke-width="4.6" stroke-linecap="round"/>
+</svg>

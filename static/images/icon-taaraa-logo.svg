@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Back half of orbital ring -->
+  <path d="M26 76 C12 65 24 41 55 28 C82 17 104 20 105 33" stroke="#162B4D" stroke-width="4.2" stroke-linecap="round"/>
+  <!-- Left steel-blue T half -->
+  <path d="M24 30 H62 V46 H48 V98 L62 88 V46" fill="#8199BA" stroke="#162B4D" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M24 30 H60 V46 H48 V98 L60 90 V46 Z" fill="#8199BA" stroke="#162B4D" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Right coral-red T half -->
+  <path d="M60 30 H96 V46 H74 V86 L60 98 V30 Z" fill="#E55842" stroke="#162B4D" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Inner white vertical divider highlight -->
+  <path d="M60 32 V94" stroke="#FFFFFF" stroke-width="2.2" opacity="0.65"/>
+  <!-- Front half of orbital swoosh crossing over stem -->
+  <path d="M105 33 C106 47 84 68 55 80 C29 90 12 87 14 75 C15 69 21 63 30 57" stroke="#162B4D" stroke-width="4.4" stroke-linecap="round"/>
+  <!-- Golden planet dot on left orbit -->
+  <circle cx="24" cy="63" r="6" fill="#EAB543" stroke="#162B4D" stroke-width="3.2"/>
+</svg>

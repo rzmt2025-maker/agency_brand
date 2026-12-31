@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block body %}
+{% include "partials/topbar.html" %}
+<main class="page-wrap">
+  <div class="breadcrumbs" id="brand-breadcrumbs"><a href="/brand" data-bc-hub>Home</a><span>/</span><span>Brand</span></div>
+  <div class="page-heading"><span class="heading-line"></span><div class="page-heading-row"><span class="page-heading-badge theme-indigo" id="brand-page-badge"><i data-lucide="award" style="width:22px;height:22px"></i></span><h1 id="brand-page-title">Brand</h1></div></div>
+  <div id="brand-mount" data-initial-section="{{ initial_section or '' }}"></div>
+</main>
+{% endblock %}
+{% block scripts %}
+<script src="/static/js/photorealistic-generator.js?v=20261204c"></script>
+<script src="/static/js/brand.js?v=20261228a"></script>
+{% endblock %}

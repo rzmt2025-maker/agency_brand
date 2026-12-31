@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Outer eye silhouette -->
+  <path d="M12 60 C24 34 42 24 60 24 C78 24 96 34 108 60 C96 86 78 96 60 96 C42 96 24 86 12 60 Z" fill="#FFFFFF" stroke="#162B4D" stroke-width="4.4" stroke-linejoin="round"/>
+  <!-- Steel iris -->
+  <circle cx="60" cy="60" r="24" fill="#8199BA" stroke="#162B4D" stroke-width="4"/>
+  <!-- Golden ring + coral sensor core -->
+  <circle cx="60" cy="60" r="14" fill="#EAB543" stroke="#162B4D" stroke-width="3.6"/>
+  <circle cx="60" cy="60" r="6.5" fill="#E55842" stroke="#162B4D" stroke-width="2.6"/>
+  <circle cx="67" cy="52" r="3.5" fill="#FFFFFF"/>
+</svg>

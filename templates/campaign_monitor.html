@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block body %}
+{% include "partials/topbar.html" %}
+<main class="page-wrap">
+  <div class="breadcrumbs"><a href="/home">Home</a><span>/</span><a href="/ooh-ad-exchange">OOH Ad Exchange</a><span>/</span><span>Campaign Pipeline</span></div>
+  <div class="page-heading"><span class="heading-line"></span><div class="page-heading-row"><span class="page-heading-badge theme-emerald"><i data-lucide="activity" style="width:22px;height:22px"></i></span><h1>Campaign Pipeline</h1></div></div>
+  <div id="campaign-monitor-mount" data-campaign-id="{{ campaign_id }}"></div>
+</main>
+{% endblock %}
+{% block scripts %}
+<script src="/static/js/photorealistic-generator.js?v=20261204c"></script>
+<script src="/static/js/brand.js?v=20261222d"></script>
+<script src="/static/js/exchange.js?v=20261222c"></script>
+{% endblock %}

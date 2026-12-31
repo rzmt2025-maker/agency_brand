@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Top cube face -->
+  <polygon points="60,16 102,38 60,60 18,38" fill="#EAB543" stroke="#162B4D" stroke-width="4.2" stroke-linejoin="round"/>
+  <!-- Left cube face -->
+  <polygon points="18,38 60,60 60,104 18,82" fill="#8199BA" stroke="#162B4D" stroke-width="4.2" stroke-linejoin="round"/>
+  <!-- Right cube face -->
+  <polygon points="102,38 60,60 60,104 102,82" fill="#E55842" stroke="#162B4D" stroke-width="4.2" stroke-linejoin="round"/>
+  <!-- Center tape ribbon -->
+  <path d="M39 27 L81 49 V68 L69 62 V55 L28 33" fill="#FFFFFF" stroke="#162B4D" stroke-width="3.4" stroke-linejoin="round"/>
+</svg>

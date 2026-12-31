@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{ page_title or 'TAARAA OS' }}</title>
+  <meta name="description" content="Plan. Execute. Verify. Settle." />
+  <meta property="og:title" content="{{ page_title or 'TAARAA OS' }}" />
+  <meta property="og:description" content="Plan. Execute. Verify. Settle." />
+  <meta property="og:type" content="website" />
+  <script>
+    /* Page enter fade fallback where native cross-document View Transitions are unavailable */
+    if (!('onpagereveal' in window) && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+      document.documentElement.classList.add('taaraa-page-fx');
+    }
+  </script>
+  <link rel="icon" href="/static/favicon.ico?v=20261228a" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/static/images/icon-taaraa-logo.svg?v=20261228a" />
+  <link rel="icon" type="image/png" href="/static/images/favicon.png?v=20261228a" />
+  <link rel="apple-touch-icon" href="/static/images/favicon.png?v=20261228a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..800,100&family=JetBrains+Mono:wght@600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="/static/css/styles.css?v=20261231d" />
+  <script src="/static/js/lucide.min.js?v=1.88.0"></script>
+</head>
+<body>
+  {% block body %}{% endblock %}
+  <div id="taaraa-modal-root"></div>
+  <script src="/static/js/icons.js?v=20261205a"></script>
+  <script src="/static/js/store.js?v=20261231b"></script>
+  <script src="/static/js/ui.js?v=20261231e"></script>
+  <script src="/static/js/motion.js?v=20261221a" defer></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

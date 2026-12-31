@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Angled top clapper arm -->
+  <g transform="rotate(-14 20 44)">
+    <rect x="18" y="22" width="84" height="16" rx="4" fill="#162B4D" stroke="#162B4D" stroke-width="3.8"/>
+    <polygon points="32,22 44,22 38,38 26,38" fill="#E55842"/>
+    <polygon points="54,22 66,22 60,38 48,38" fill="#EAB543"/>
+    <polygon points="76,22 88,22 82,38 70,38" fill="#8199BA"/>
+  </g>
+  <!-- Horizontal middle slate bar -->
+  <rect x="18" y="44" width="84" height="14" fill="#162B4D" stroke="#162B4D" stroke-width="3.8"/>
+  <polygon points="30,44 42,44 36,58 24,58" fill="#EAB543"/>
+  <polygon points="52,44 64,44 58,58 46,58" fill="#E55842"/>
+  <polygon points="74,44 86,44 80,58 68,58" fill="#EAB543"/>
+  <!-- Lower slate body -->
+  <path d="M18 58 H102 V92 C102 97 98 101 93 101 H27 C22 101 18 97 18 92 V58 Z" fill="#8199BA" stroke="#162B4D" stroke-width="4.2" stroke-linejoin="round"/>
+  <!-- Motion speed lines on left -->
+  <line x1="10" y1="74" x2="26" y2="74" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round"/>
+  <line x1="14" y1="84" x2="28" y2="84" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- Coral-red play triangle -->
+  <polygon points="51,67 77,80 51,93" fill="#E55842" stroke="#162B4D" stroke-width="4" stroke-linejoin="round"/>
+</svg>
